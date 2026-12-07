@@ -31,6 +31,16 @@
 <table>
   <tr>
     <td width="50%" valign="top">
+      <h3><img src="https://skillicons.dev/icons?i=nodejs" alt="" width="28" align="absmiddle" /> Backlog de Jogos</h3>
+      <img src="https://img.shields.io/badge/status-em%20desenvolvimento-yellow?style=flat-square" />
+      <p>API REST em Node.js e Express para organizar um backlog de jogos: o que quero jogar, o que estou jogando e o que já zerei, com plataforma e nota.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white" />
+        <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" />
+      </p>
+      <a href="https://github.com/gabrielfernandesdelara/backlog-jogos">Código</a>
+    </td>
+    <td width="50%" valign="top">
       <h3><img src="https://raw.githubusercontent.com/gabrielfernandesdelara/DeadByRandomizer/main/assets/images/icons/Icon.png" alt="" width="28" align="absmiddle" /> DeadByRandomizer</h3>
       <img src="https://img.shields.io/badge/status-em%20desenvolvimento-yellow?style=flat-square" />
       <p>Gerador de builds aleatórias para Dead by Daylight, com mais de 300 perks organizadas por personagem e categoria.</p>
@@ -41,6 +51,8 @@
       <a href="https://dead-by-randomizer.vercel.app">Ver online</a> ·
       <a href="https://github.com/gabrielfernandesdelara/DeadByRandomizer">Código</a>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3><img src="https://raw.githubusercontent.com/gabrielfernandesdelara/Pokemon-Random-Info/main/Src/Images/Leavanny-icon.png" alt="" width="28" align="absmiddle" /> Pokemon-Random-Info</h3>
       <img src="https://img.shields.io/badge/status-finalizado-brightgreen?style=flat-square" />
@@ -52,6 +64,7 @@
       <a href="https://pokemon-randomizer-team.vercel.app/">Ver online</a> ·
       <a href="https://github.com/gabrielfernandesdelara/Pokemon-Random-Info">Código</a>
     </td>
+    <td width="50%" valign="top"></td>
   </tr>
 </table>
 
