@@ -37,6 +37,7 @@
       <p>
         <img src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white" />
         <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" />
+        <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" />
       </p>
       <a href="https://github.com/gabrielfernandesdelara/backlog-jogos">Código</a>
     </td>
